@@ -35,4 +35,5 @@ Para executar este notebook em seu ambiente local, siga os passos abaixo:
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/SEU-USUARIO/NOME-DO-SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/NOME-DO-SEU-REPOSITORIO.git)
+
+   git clone [https://github.com/rafa408/Projeto-final-Bootcamp.git](https://github.com//rafa408/Projeto-final-Bootcamp.git)
